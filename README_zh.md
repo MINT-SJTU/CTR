@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <sup>1</sup>School of AI, Shanghai Jiao Tong University &nbsp;&nbsp;
+  <sup>1</sup>School of AI, Shanghai Jiao Tong University<br/>
   <sup>2</sup>Central South University &nbsp;&nbsp;
   <sup>3</sup>South China Normal University &nbsp;&nbsp;
   <sup>4</sup>University of Sydney<br/>
