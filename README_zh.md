@@ -23,7 +23,6 @@
 </p>
 
 <p align="center">
-  <a href="https://openreview.net/forum?id=uZzi3DpceG"><img alt="ICLR 2027 Accepted" src="https://img.shields.io/badge/ICLR%202027-Accepted-2563eb"/></a>
   <a href="https://arxiv.org/abs/2610.26507"><img alt="arXiv 2610.26507" src="https://img.shields.io/badge/arXiv-2610.26507-b31b1b"/></a>
   <a href="https://mint-sjtu.github.io/CTR/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-0ea5e9"/></a>
   <a href="https://huggingface.co/papers/2610.26507"><img alt="Hugging Face Paper" src="https://img.shields.io/badge/%F0%9F%A4%97%20Paper-Hugging%20Face-ffd21e"/></a>
