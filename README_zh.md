@@ -1,13 +1,41 @@
-<h1 align="center">CTR：真机视频与数据集重定时</h1>
+<h1 align="center">Learn the Task, Not the Schedule:<br/>Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning</h1>
 
 <p align="center">
-  <a href="https://huggingface.co/docs/lerobot/lerobot-dataset-v3"><img alt="LeRobot dataset format v3.0" src="https://img.shields.io/badge/LeRobot%20Data-v3.0-f59e0b"/></a>
-  <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-ef4444"/></a>
-  <a href="./docs/raw-verification.md#frozen-raw-inputs"><img alt="Four verified raw task datasets" src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-4%20raw%20tasks-ffcc4d"/></a>
+  <strong>ICLR 2027</strong>
 </p>
 
-[English](README.md)
+<p align="center">
+  Shuyuan Hu<sup>1,*</sup>,
+  Deng-Ke Wu<sup>1,*</sup>,
+  Yifan Jin<sup>1,2</sup>,
+  Qianhang Luo<sup>1,3</sup>,
+  Mingchen Ju<sup>4</sup>,
+  Kai Ye<sup>1</sup>,
+  Bo Zhao<sup>1,†</sup>
+</p>
 
+<p align="center">
+  <sup>1</sup>School of AI, Shanghai Jiao Tong University<br/>
+  <sup>2</sup>Central South University &nbsp;&nbsp;
+  <sup>3</sup>South China Normal University &nbsp;&nbsp;
+  <sup>4</sup>University of Sydney<br/>
+  <sub><sup>*</sup>Equal contribution. &nbsp;&nbsp; <sup>†</sup>Corresponding author.</sub>
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2610.26507"><img alt="arXiv 2610.26507" src="https://img.shields.io/badge/arXiv-2610.26507-b31b1b"/></a>
+  <a href="https://mint-sjtu.github.io/CTR/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-0ea5e9"/></a>
+  <a href="https://huggingface.co/papers/2610.26507"><img alt="Hugging Face Paper" src="https://img.shields.io/badge/%F0%9F%A4%97%20Paper-Hugging%20Face-ffd21e"/></a>
+  <a href="./docs/raw-verification.md#frozen-raw-inputs"><img alt="Four verified raw task datasets" src="https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-4%20raw%20tasks-ffcc4d"/></a>
+  <a href="https://huggingface.co/docs/lerobot/lerobot-dataset-v3"><img alt="LeRobot dataset format v3.0" src="https://img.shields.io/badge/LeRobot%20Data-v3.0-f59e0b"/></a>
+  <a href="./LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-ef4444"/></a>
+</p>
+
+<p align="center">
+  <a href="README.md">English</a>
+</p>
+
+**CTR（Constraint-preserving Temporal Recombination）** 官方代码仓库（**ICLR 2027** 接收）。
 将双臂顺序演示重组为可重叠执行的演示：识别交互、规划左右臂各自的源时间轴、
 合成主视角，并同步重映射 action/state 与腕部视频。本次发布只包含真机数据处理。
 
@@ -67,6 +95,18 @@ python -m pytest -q -rs
 CPU 测试不能代替真实视频、数据集和机器人几何验证。
 [发布记录](docs/release.md)列出来源、验证结果和限制。
 自有代码采用 [MIT](LICENSE)，外部模型、依赖和机器人资产保留各自许可。
+
+## 引用
+
+```bibtex
+@inproceedings{hu2027ctr,
+  title     = {Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning},
+  author    = {Hu, Shuyuan and Wu, Deng-Ke and Jin, Yifan and Luo, Qianhang and Ju, Mingchen and Ye, Kai and Zhao, Bo},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=uZzi3DpceG}
+}
+```
 
 ## 🏫 Affiliations
 
