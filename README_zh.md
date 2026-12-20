@@ -112,5 +112,4 @@ CPU 测试不能代替真实视频、数据集和机器人几何验证。
 
 <p align="center">
   <img alt="SJTU community visual" src="./docs/assets/affiliations/sjtu.png" height="68"/>
-  <img alt="EvoMind" src="./docs/assets/affiliations/evomind1.png" height="60"/>
 </p>
