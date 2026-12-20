@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Shanghai Jiao Tong University" src="./docs/assets/affiliations/sjtu.png" height="72"/>
+</p>
+
 <h1 align="center">Learn the Task, Not the Schedule:<br/>Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning</h1>
 
 <p align="center">
@@ -107,9 +111,3 @@ CPU 测试不能代替真实视频、数据集和机器人几何验证。
   url       = {https://openreview.net/forum?id=uZzi3DpceG}
 }
 ```
-
-## 🏫 Affiliations
-
-<p align="center">
-  <img alt="SJTU community visual" src="./docs/assets/affiliations/sjtu.png" height="68"/>
-</p>

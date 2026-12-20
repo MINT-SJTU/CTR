@@ -1,3 +1,7 @@
+<p align="center">
+  <img alt="Shanghai Jiao Tong University" src="./docs/assets/affiliations/sjtu.png" height="72"/>
+</p>
+
 <h1 align="center">Learn the Task, Not the Schedule:<br/>Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning</h1>
 
 <p align="center">
@@ -146,9 +150,3 @@ source snapshot, packaging scope and verification limitations.
 
 CTR-owned code is released under [MIT](LICENSE). External libraries, models and
 robot geometry retain their own terms; see [third-party dependencies](THIRD_PARTY.md).
-
-## 🏫 Affiliations
-
-<p align="center">
-  <img alt="SJTU community visual" src="./docs/assets/affiliations/sjtu.png" height="68"/>
-</p>
